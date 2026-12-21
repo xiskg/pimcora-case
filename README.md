@@ -3,7 +3,9 @@
 **A handmade notebook atelier where the storefront, the configurator, the
 checkout, and the back office are one designed system.**
 
-![Handbound Pimcora notebook with floral cover](images/hero-capa-1600.webp)
+![Pimcora Bancada — 3D notebook configurator](images/bancada-3d-configurator.jpg)
+
+![Pimcora store home](images/store-home.jpg)
 
 | | |
 |---|---|
