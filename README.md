@@ -3,6 +3,12 @@
 **A handmade notebook atelier where the storefront, the configurator, the
 checkout, and the back office are one designed system.**
 
+![Handbound Pimcora notebook with floral cover](images/hero-capa-1600.webp)
+
+| | |
+|---|---|
+| ![Two handbound notebooks](images/dois-cadernos-1600.webp) | ![Notebook from the atelier collection](images/a5-caju-frente.webp) |
+
 Pimcora is my own brand of handbound notebooks and paper goods. I designed and
 built the whole digital operation around it: the public store, the
 personalization workbench (*Bancada*), 3D product visualization, checkout,
